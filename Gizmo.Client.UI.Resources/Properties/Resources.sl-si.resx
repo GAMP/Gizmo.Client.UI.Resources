@@ -1233,6 +1233,9 @@
   <data name="GIZ_USER_AGREEMENT_DIALOG_TITLE" xml:space="preserve">
     <value>Politika zasebnosti in pogoji uporabe</value>
   </data>
+  <data name="GIZ_USER_AGREEMENT_LOAD_ERROR_MESSAGE" xml:space="preserve">
+    <value>Uporabniških pogodb ni bilo mogoče naložiti. Poskusite znova ali prekličite za odjavo.</value>
+  </data>
   <data name="GIZ_USER_LOCK_SCREEN_INCORRECT_PIN" xml:space="preserve">
     <value>Napačen PIN</value>
   </data>

@@ -2463,6 +2463,12 @@ namespace Gizmo.Client.UI.Resources.Properties {
             }
         }
         
+        public static string GIZ_USER_AGREEMENT_LOAD_ERROR_MESSAGE {
+            get {
+                return ResourceManager.GetString("GIZ_USER_AGREEMENT_LOAD_ERROR_MESSAGE", resourceCulture);
+            }
+        }
+        
         public static string GIZ_USER_LOCK_SCREEN_INCORRECT_PIN {
             get {
                 return ResourceManager.GetString("GIZ_USER_LOCK_SCREEN_INCORRECT_PIN", resourceCulture);

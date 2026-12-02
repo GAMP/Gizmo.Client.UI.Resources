@@ -1233,6 +1233,9 @@
   <data name="GIZ_USER_AGREEMENT_DIALOG_TITLE" xml:space="preserve">
     <value>Məxfilik Siyasəti və İstifadə Şərtləri</value>
   </data>
+  <data name="GIZ_USER_AGREEMENT_LOAD_ERROR_MESSAGE" xml:space="preserve">
+    <value>İstifadəçi razılaşmalarını yükləmək mümkün olmadı. Yenidən cəhd edin və ya çıxmaq üçün ləğv edin.</value>
+  </data>
   <data name="GIZ_USER_LOCK_SCREEN_INCORRECT_PIN" xml:space="preserve">
     <value>Yanlış PIN</value>
   </data>

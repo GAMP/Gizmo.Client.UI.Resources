@@ -1233,6 +1233,9 @@
   <data name="GIZ_USER_AGREEMENT_DIALOG_TITLE" xml:space="preserve">
     <value>Πολιτική Απορρήτου και Όροι Χρήσης</value>
   </data>
+  <data name="GIZ_USER_AGREEMENT_LOAD_ERROR_MESSAGE" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η φόρτωση των συμφωνιών χρήστη. Δοκιμάστε ξανά ή ακυρώστε για αποσύνδεση.</value>
+  </data>
   <data name="GIZ_USER_LOCK_SCREEN_INCORRECT_PIN" xml:space="preserve">
     <value>Λάθος PIN</value>
   </data>

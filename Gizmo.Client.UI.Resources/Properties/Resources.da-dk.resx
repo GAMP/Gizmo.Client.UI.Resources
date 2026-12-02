@@ -1233,6 +1233,9 @@
   <data name="GIZ_USER_AGREEMENT_DIALOG_TITLE" xml:space="preserve">
     <value>Privatlivspolitik og vilkår for brug</value>
   </data>
+  <data name="GIZ_USER_AGREEMENT_LOAD_ERROR_MESSAGE" xml:space="preserve">
+    <value>Brugeraftalerne kunne ikke indlæses. Prøv igen, eller annuller for at logge ud.</value>
+  </data>
   <data name="GIZ_USER_LOCK_SCREEN_INCORRECT_PIN" xml:space="preserve">
     <value>Forkert pinkode</value>
   </data>
