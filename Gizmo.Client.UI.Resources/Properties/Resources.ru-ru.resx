@@ -661,7 +661,7 @@
     <value>Покупки</value>
   </data>
   <data name="GIZ_USER_LADDER" xml:space="preserve">
-    <value>Лестница</value>
+    <value>Уровни привилегий</value>
   </data>
   <data name="GIZ_USER_ACHIEVEMENTS" xml:space="preserve">
     <value>Достижения</value>
@@ -670,10 +670,10 @@
     <value>Испытания</value>
   </data>
   <data name="GIZ_USER_LADDER_LOADING" xml:space="preserve">
-    <value>Загрузка лестницы…</value>
+    <value>Загрузка уровней привилегий…</value>
   </data>
   <data name="GIZ_USER_LADDER_EMPTY" xml:space="preserve">
-    <value>Лестница недоступна для вашего аккаунта</value>
+    <value>Уровни привилегий недоступны для вашего аккаунта</value>
   </data>
   <data name="GIZ_USER_LADDER_PERIOD_DAY" xml:space="preserve">
     <value>Сегодня</value>
@@ -805,7 +805,7 @@
     <value>{0} очк. до {1}</value>
   </data>
   <data name="GIZ_USER_LADDER_VIEW_FULL" xml:space="preserve">
-    <value>Вся лестница</value>
+    <value>Все уровни привилегий</value>
   </data>
   <data name="GIZ_USER_LADDER_SECURED" xml:space="preserve">
     <value>Закреплён</value>
