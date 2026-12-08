@@ -246,6 +246,24 @@
   <data name="GIZ_CHANGE_PASSWORD_NEW_PASSWORD" xml:space="preserve">
     <value>Новый пароль</value>
   </data>
+  <data name="GIZ_CHANGE_USERNAME_TITLE" xml:space="preserve">
+    <value>Смена логина</value>
+  </data>
+  <data name="GIZ_CHANGE_USERNAME_MESSAGE" xml:space="preserve">
+    <value>Ваш логин слишком короткий. Начиная с новой версии логин должен содержать не менее 3 символов. Пожалуйста, придумайте новый логин.</value>
+  </data>
+  <data name="GIZ_CHANGE_USERNAME_NEW_USERNAME" xml:space="preserve">
+    <value>Новый логин</value>
+  </data>
+  <data name="GIZ_CHANGE_USERNAME_SUBMIT" xml:space="preserve">
+    <value>Сменить</value>
+  </data>
+  <data name="GIZ_CHANGE_USERNAME_LATER" xml:space="preserve">
+    <value>Позже</value>
+  </data>
+  <data name="GIZ_CHANGE_USERNAME_ERROR_MESSAGE" xml:space="preserve">
+    <value>Не удалось сменить логин. Попробуйте позже.</value>
+  </data>
   <data name="GIZ_CONFIRMATION_CODE_LENGTH_ERROR" xml:space="preserve">
     <value>Код подтверждения должен содержать {0} цифр!</value>
   </data>
@@ -1578,6 +1596,9 @@
   </data>
   <data name="GIZ_GEN_VE_MAX_LENGTH" xml:space="preserve">
     <value>Длина поля не должна превышать {1} символов.</value>
+  </data>
+  <data name="GIZ_GEN_VE_USERNAME_MIN_LENGTH" xml:space="preserve">
+    <value>Логин должен содержать не менее 3 символов</value>
   </data>
   <data name="GIZ_COUNTRY_OTHER" xml:space="preserve">
     <value>Другая</value>

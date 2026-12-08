@@ -246,6 +246,24 @@
   <data name="GIZ_CHANGE_PASSWORD_NEW_PASSWORD" xml:space="preserve">
     <value>Novo geslo</value>
   </data>
+  <data name="GIZ_CHANGE_USERNAME_TITLE" xml:space="preserve">
+    <value>Change username</value>
+  </data>
+  <data name="GIZ_CHANGE_USERNAME_MESSAGE" xml:space="preserve">
+    <value>Your username is too short. Starting with the new version a username must contain at least 3 characters. Please choose a new username.</value>
+  </data>
+  <data name="GIZ_CHANGE_USERNAME_NEW_USERNAME" xml:space="preserve">
+    <value>New username</value>
+  </data>
+  <data name="GIZ_CHANGE_USERNAME_SUBMIT" xml:space="preserve">
+    <value>Change</value>
+  </data>
+  <data name="GIZ_CHANGE_USERNAME_LATER" xml:space="preserve">
+    <value>Later</value>
+  </data>
+  <data name="GIZ_CHANGE_USERNAME_ERROR_MESSAGE" xml:space="preserve">
+    <value>The username could not be changed. Please try again later.</value>
+  </data>
   <data name="GIZ_CONFIRMATION_CODE_LENGTH_ERROR" xml:space="preserve">
     <value>Potrditvena koda mora imeti {0} številk!</value>
   </data>
@@ -1524,6 +1542,9 @@ Prosimo, napolnite svoj račun zdaj.</value>
   </data>
   <data name="GIZ_GEN_VE_MAX_LENGTH" xml:space="preserve">
     <value>Polje ne sme biti daljše od {1} znaka.</value>
+  </data>
+  <data name="GIZ_GEN_VE_USERNAME_MIN_LENGTH" xml:space="preserve">
+    <value>Username must be at least 3 characters long</value>
   </data>
   <data name="GIZ_COUNTRY_OTHER" xml:space="preserve">
     <value>Drugo</value>
