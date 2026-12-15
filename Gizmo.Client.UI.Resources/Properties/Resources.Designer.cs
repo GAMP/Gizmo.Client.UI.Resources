@@ -2686,7 +2686,70 @@ namespace Gizmo.Client.UI.Resources.Properties {
                 return ResourceManager.GetString("GIZ_PASSWORD_RECOVERY_WAITING_CONFIRMATION", resourceCulture);
             }
         }
-        
+
+        /// <summary>
+        ///   Looks up a localized string similar to A confirmation request has been sent to {0}. Accept it on your phone and keep this screen open..
+        /// </summary>
+        public static string GIZ_CONFIRMATION_PUSH_HINT {
+            get {
+                return ResourceManager.GetString("GIZ_CONFIRMATION_PUSH_HINT", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Confirm on your phone.
+        /// </summary>
+        public static string GIZ_PASSWORD_RECOVERY_PUSH_TITLE {
+            get {
+                return ResourceManager.GetString("GIZ_PASSWORD_RECOVERY_PUSH_TITLE", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Confirm the request on your phone to continue password recovery..
+        /// </summary>
+        public static string GIZ_PASSWORD_RECOVERY_PUSH_SUBTITLE {
+            get {
+                return ResourceManager.GetString("GIZ_PASSWORD_RECOVERY_PUSH_SUBTITLE", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Complete the call to continue registration..
+        /// </summary>
+        public static string GIZ_REGISTRATION_CALL_SUBTITLE {
+            get {
+                return ResourceManager.GetString("GIZ_REGISTRATION_CALL_SUBTITLE", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Confirm the request on your phone to continue registration..
+        /// </summary>
+        public static string GIZ_REGISTRATION_PUSH_SUBTITLE {
+            get {
+                return ResourceManager.GetString("GIZ_REGISTRATION_PUSH_SUBTITLE", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to A verification code has been sent to the Telegram account of {0}. Check Telegram and enter the code below.
+        /// </summary>
+        public static string GIZ_USER_CONFIRMATION_TELEGRAM_MESSAGE {
+            get {
+                return ResourceManager.GetString("GIZ_USER_CONFIRMATION_TELEGRAM_MESSAGE", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to You will receive a call at {0}. Answer it, listen to the verification code and enter it below.
+        /// </summary>
+        public static string GIZ_USER_CONFIRMATION_VOICE_MESSAGE {
+            get {
+                return ResourceManager.GetString("GIZ_USER_CONFIRMATION_VOICE_MESSAGE", resourceCulture);
+            }
+        }
+
         /// <summary>
         ///   Looks up a localized string similar to At least 1 lowercase letter.
         /// </summary>

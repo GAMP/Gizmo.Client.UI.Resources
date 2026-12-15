@@ -1972,4 +1972,25 @@ Lütfen hesabınıza şimdi bakiye yükleyin.</value>
   <data name="GIZ_PASSWORD_RECOVERY_WAITING_CONFIRMATION" xml:space="preserve">
     <value>Onay bekleniyor...</value>
   </data>
+  <data name="GIZ_CONFIRMATION_PUSH_HINT" xml:space="preserve">
+    <value>{0} numarasına bir onay isteği gönderildi. Telefonunuzda onaylayın ve bu ekranı açık tutun.</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_TITLE" xml:space="preserve">
+    <value>Telefonunuzda onaylayın</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Parola kurtarmaya devam etmek için telefonunuzdaki isteği onaylayın.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_CALL_SUBTITLE" xml:space="preserve">
+    <value>Kayda devam etmek için aramayı tamamlayın.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Kayda devam etmek için telefonunuzdaki isteği onaylayın.</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_TELEGRAM_MESSAGE" xml:space="preserve">
+    <value>{0} numarasının Telegram hesabına bir doğrulama kodu gönderildi. Telegram'ı kontrol edin ve kodu aşağıya girin</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_VOICE_MESSAGE" xml:space="preserve">
+    <value>{0} numarasına bir arama gelecek. Aramayı yanıtlayın, doğrulama kodunu dinleyin ve aşağıya girin</value>
+  </data>
 </root>

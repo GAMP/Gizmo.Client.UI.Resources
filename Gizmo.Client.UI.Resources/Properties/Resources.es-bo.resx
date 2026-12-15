@@ -1972,4 +1972,25 @@ Por favor recarga tu cuenta.</value>
   <data name="GIZ_PASSWORD_RECOVERY_WAITING_CONFIRMATION" xml:space="preserve">
     <value>Esperando confirmación...</value>
   </data>
+  <data name="GIZ_CONFIRMATION_PUSH_HINT" xml:space="preserve">
+    <value>Se envió una solicitud de confirmación a {0}. Acéptela en su teléfono y mantenga esta pantalla abierta.</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_TITLE" xml:space="preserve">
+    <value>Confirme en su teléfono</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Confirme la solicitud en su teléfono para continuar con la recuperación de la contraseña.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_CALL_SUBTITLE" xml:space="preserve">
+    <value>Complete la llamada para continuar con el registro.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Confirme la solicitud en su teléfono para continuar con el registro.</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_TELEGRAM_MESSAGE" xml:space="preserve">
+    <value>Se ha enviado un código de verificación a la cuenta de Telegram del número {0}. Revisa Telegram e ingresa el código a continuación</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_VOICE_MESSAGE" xml:space="preserve">
+    <value>Recibirás una llamada al número {0}. Contesta, escucha el código de verificación e ingrésalo a continuación</value>
+  </data>
 </root>

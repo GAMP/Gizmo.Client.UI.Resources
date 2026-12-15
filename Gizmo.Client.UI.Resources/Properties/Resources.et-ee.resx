@@ -1971,4 +1971,25 @@
   <data name="GIZ_PASSWORD_RECOVERY_WAITING_CONFIRMATION" xml:space="preserve">
     <value>Kinnituse ootel...</value>
   </data>
+  <data name="GIZ_CONFIRMATION_PUSH_HINT" xml:space="preserve">
+    <value>Numbrile {0} saadeti kinnitustaotlus. Kinnitage see telefonis ja hoidke see ekraan avatuna.</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_TITLE" xml:space="preserve">
+    <value>Kinnitage telefonis</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Parooli taastamise jätkamiseks kinnitage taotlus telefonis.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_CALL_SUBTITLE" xml:space="preserve">
+    <value>Registreerimise jätkamiseks lõpetage kõne.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Registreerimise jätkamiseks kinnitage taotlus telefonis.</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_TELEGRAM_MESSAGE" xml:space="preserve">
+    <value>Kinnituskood saadeti numbri {0} Telegrami kontole. Kontrollige Telegrami ja sisestage kood allpool</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_VOICE_MESSAGE" xml:space="preserve">
+    <value>Numbrile {0} helistatakse. Vastake kõnele, kuulake kinnituskood ja sisestage see allpool</value>
+  </data>
 </root>

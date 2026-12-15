@@ -1972,4 +1972,25 @@ Genoplad venligst din konto nu.</value>
   <data name="GIZ_PASSWORD_RECOVERY_WAITING_CONFIRMATION" xml:space="preserve">
     <value>Venter på bekræftelse...</value>
   </data>
+  <data name="GIZ_CONFIRMATION_PUSH_HINT" xml:space="preserve">
+    <value>Der er sendt en bekræftelsesanmodning til {0}. Godkend den på din telefon, og hold denne skærm åben.</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_TITLE" xml:space="preserve">
+    <value>Bekræft på din telefon</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Bekræft anmodningen på din telefon for at fortsætte gendannelsen af adgangskoden.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_CALL_SUBTITLE" xml:space="preserve">
+    <value>Gennemfør opkaldet for at fortsætte registreringen.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Bekræft anmodningen på din telefon for at fortsætte registreringen.</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_TELEGRAM_MESSAGE" xml:space="preserve">
+    <value>En bekræftelseskode er sendt til Telegram-kontoen for {0}. Tjek Telegram, og indtast koden nedenfor</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_VOICE_MESSAGE" xml:space="preserve">
+    <value>Du bliver ringet op på {0}. Besvar opkaldet, lyt til bekræftelseskoden, og indtast den nedenfor</value>
+  </data>
 </root>

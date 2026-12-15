@@ -1972,4 +1972,25 @@ Zəhmət olmasa balansınızı artırın.</value>
   <data name="GIZ_PASSWORD_RECOVERY_WAITING_CONFIRMATION" xml:space="preserve">
     <value>Təsdiq gözlənilir...</value>
   </data>
+  <data name="GIZ_CONFIRMATION_PUSH_HINT" xml:space="preserve">
+    <value>{0} nömrəsinə təsdiq sorğusu göndərildi. Onu telefonda təsdiqləyin və bu ekranı bağlamayın.</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_TITLE" xml:space="preserve">
+    <value>Telefonda təsdiqləyin</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Şifrənin bərpasını davam etdirmək üçün telefonda sorğunu təsdiqləyin.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_CALL_SUBTITLE" xml:space="preserve">
+    <value>Qeydiyyatı davam etdirmək üçün zəngi tamamlayın.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Qeydiyyatı davam etdirmək üçün telefonda sorğunu təsdiqləyin.</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_TELEGRAM_MESSAGE" xml:space="preserve">
+    <value>{0} nömrəsinin Telegram hesabına təsdiq kodu göndərildi. Telegram-ı yoxlayın və kodu aşağıya daxil edin</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_VOICE_MESSAGE" xml:space="preserve">
+    <value>{0} nömrəsinə zəng ediləcək. Zəngə cavab verin, təsdiq kodunu dinləyin və aşağıya daxil edin</value>
+  </data>
 </root>

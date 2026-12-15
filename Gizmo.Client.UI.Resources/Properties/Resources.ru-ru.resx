@@ -1972,4 +1972,25 @@
   <data name="GIZ_PASSWORD_RECOVERY_WAITING_CONFIRMATION" xml:space="preserve">
     <value>Ожидание подтверждения...</value>
   </data>
+  <data name="GIZ_CONFIRMATION_PUSH_HINT" xml:space="preserve">
+    <value>На номер {0} отправлен запрос подтверждения. Подтвердите его на телефоне и не закрывайте эту страницу.</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_TITLE" xml:space="preserve">
+    <value>Подтверждение на телефоне</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Подтвердите запрос на телефоне, чтобы продолжить восстановление пароля.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_CALL_SUBTITLE" xml:space="preserve">
+    <value>Завершите звонок, чтобы продолжить регистрацию.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Подтвердите запрос на телефоне, чтобы продолжить регистрацию.</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_TELEGRAM_MESSAGE" xml:space="preserve">
+    <value>Код подтверждения отправлен в Telegram номера {0}. Проверьте Telegram и введите код ниже</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_VOICE_MESSAGE" xml:space="preserve">
+    <value>На номер {0} поступит звонок. Ответьте, прослушайте код подтверждения и введите его ниже</value>
+  </data>
 </root>

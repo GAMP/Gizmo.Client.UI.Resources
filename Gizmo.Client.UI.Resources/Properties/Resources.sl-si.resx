@@ -1972,4 +1972,25 @@ Prosimo, napolnite svoj račun zdaj.</value>
   <data name="GIZ_PASSWORD_RECOVERY_WAITING_CONFIRMATION" xml:space="preserve">
     <value>Čakanje na potrditev...</value>
   </data>
+  <data name="GIZ_CONFIRMATION_PUSH_HINT" xml:space="preserve">
+    <value>Na {0} je bila poslana zahteva za potrditev. Sprejmite jo na telefonu in pustite ta zaslon odprt.</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_TITLE" xml:space="preserve">
+    <value>Potrdite na telefonu</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Potrdite zahtevo na telefonu za nadaljevanje obnovitve gesla.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_CALL_SUBTITLE" xml:space="preserve">
+    <value>Dokončajte klic za nadaljevanje registracije.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Potrdite zahtevo na telefonu za nadaljevanje registracije.</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_TELEGRAM_MESSAGE" xml:space="preserve">
+    <value>Koda za preverjanje je bila poslana v račun Telegram številke {0}. Preverite Telegram in spodaj vnesite kodo</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_VOICE_MESSAGE" xml:space="preserve">
+    <value>Na {0} boste prejeli klic. Sprejmite ga, poslušajte kodo za preverjanje in jo vnesite spodaj</value>
+  </data>
 </root>
