@@ -2616,7 +2616,7 @@ namespace Gizmo.Client.UI.Resources.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Please enter the code from the text message we sent to {0}.
+        ///   Looks up a localized string similar to Please enter the verification code we sent to {0}.
         /// </summary>
         public static string GIZ_PASSWORD_RECOVERY_PLEASE_ENTER_RECOVERY_CODE {
             get {
@@ -4471,7 +4471,7 @@ namespace Gizmo.Client.UI.Resources.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to A call has been placed to {0}. Check your phone for a flash (missed) call and enter the last {1} digits of the call number.
+        ///   Looks up a localized string similar to You will receive a short call at {0}. Enter the last digits of the calling number below.
         /// </summary>
         public static string GIZ_USER_CONFIRMATION_FLASH_CALL_MESSAGE {
             get {
@@ -4507,7 +4507,7 @@ namespace Gizmo.Client.UI.Resources.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to An SMS has been sent to {0}. Check your phone’s SMS for the verification code and enter it below.
+        ///   Looks up a localized string similar to A verification code has been sent to {0}. Enter it below.
         /// </summary>
         public static string GIZ_USER_CONFIRMATION_SMS_MESSAGE {
             get {

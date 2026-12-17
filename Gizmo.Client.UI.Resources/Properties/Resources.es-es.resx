@@ -139,10 +139,10 @@
     <value>Se ha enviado un correo electrónico a {0}. Verifica el correo electrónico para obtener el código de verificación e ingrésalo a continuación</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_FLASH_CALL_MESSAGE" xml:space="preserve">
-    <value>Se ha realizado una llamada al número {0}. Verifica en tu teléfono una llamada perdida e ingresa los últimos {1} dígitos.</value>
+    <value>Recibirás una llamada breve al número {0}. Introduce a continuación los últimos dígitos del número que te llamó</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_SMS_MESSAGE" xml:space="preserve">
-    <value>Se ha enviado un mensaje de texto al número {0}. Verifica el código en el mensaje en tu teléfono e ingrésalo a continuación</value>
+    <value>Se ha enviado un código de verificación al número {0}. Introdúcelo a continuación</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_VE_EMAIL_IS_REQUIRED" xml:space="preserve">
     <value>El campo de correo electrónico es obligatorio</value>
@@ -439,7 +439,7 @@
     <value>¿Cómo le gustaría identificar su cuenta?</value>
   </data>
   <data name="GIZ_PASSWORD_RECOVERY_PLEASE_ENTER_RECOVERY_CODE" xml:space="preserve">
-    <value>Introduce el código del mensaje de texto que enviamos a {0}</value>
+    <value>Introduce el código de verificación que enviamos a {0}</value>
   </data>
   <data name="GIZ_PASSWORD_RECOVERY_RESET_PASSWORD" xml:space="preserve">
     <value>Restablecer la contraseña</value>

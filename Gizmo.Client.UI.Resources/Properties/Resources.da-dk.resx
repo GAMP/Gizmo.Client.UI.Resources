@@ -139,10 +139,10 @@
     <value>En e-mail er blevet sendt til {0}. Tjek din e-mail for bekræftelseskoden, og indtast den nedenfor</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_FLASH_CALL_MESSAGE" xml:space="preserve">
-    <value>Der er foretaget et opkald til {0}. Tjek din telefon for et (ubesvaret) opkald, og indtast de sidste {1} cifre i opkaldsnummeret</value>
+    <value>Du modtager et kort opkald på {0}. Indtast de sidste cifre i det nummer, der ringede, nedenfor</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_SMS_MESSAGE" xml:space="preserve">
-    <value>En sms er blevet sendt til {0}. Tjek din telefons SMS for bekræftelseskoden, og indtast den nedenfor</value>
+    <value>En bekræftelseskode er sendt til {0}. Indtast den nedenfor</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_VE_EMAIL_IS_REQUIRED" xml:space="preserve">
     <value>E-mail feltet er påkrævet.</value>
@@ -439,7 +439,7 @@
     <value>Hvordan vil du identificere din konto?</value>
   </data>
   <data name="GIZ_PASSWORD_RECOVERY_PLEASE_ENTER_RECOVERY_CODE" xml:space="preserve">
-    <value>Indtast venligst koden fra den sms, vi sendte til {0}</value>
+    <value>Indtast venligst bekræftelseskoden, vi sendte til {0}</value>
   </data>
   <data name="GIZ_PASSWORD_RECOVERY_RESET_PASSWORD" xml:space="preserve">
     <value>Nulstille kodeord</value>

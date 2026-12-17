@@ -139,10 +139,10 @@
     <value>{0} ünvanına e-poçt göndərildi. Təsdiq kodu üçün e-poçtunuzu yoxlayın və aşağıya qeyd edin</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_FLASH_CALL_MESSAGE" xml:space="preserve">
-    <value>{0} nömrəsinə zəng ettik. Telefonunuzda son edilmiş zənglərə baxın, son {1} rəqəmini qeyd edin</value>
+    <value>{0} nömrəsinə qısa zəng ediləcək. Zəng edən nömrənin son rəqəmlərini aşağıya daxil edin</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_SMS_MESSAGE" xml:space="preserve">
-    <value>{0} telefon nömrəsinə sms göndərdik. Mesajları kontrol edin göndərdiyimiz kodu aşağıya qeyd edin</value>
+    <value>{0} nömrəsinə təsdiq kodu göndərildi. Kodu aşağıya daxil edin</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_VE_EMAIL_IS_REQUIRED" xml:space="preserve">
     <value>E-mail xanası boş buraxılmamalıdır.</value>
@@ -439,7 +439,7 @@
     <value>Hesabınızı necə identifikasiya etmək istəyirsiniz?</value>
   </data>
   <data name="GIZ_PASSWORD_RECOVERY_PLEASE_ENTER_RECOVERY_CODE" xml:space="preserve">
-    <value>{0} nömrəsinə göndərdiyimiz kodu qeyd edin</value>
+    <value>{0} nömrəsinə göndərdiyimiz təsdiq kodunu daxil edin</value>
   </data>
   <data name="GIZ_PASSWORD_RECOVERY_RESET_PASSWORD" xml:space="preserve">
     <value>Şifrəni sıfırla</value>

@@ -139,10 +139,10 @@
     <value>An email has been sent to {0}. Check your email for the verification code and enter it below</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_FLASH_CALL_MESSAGE" xml:space="preserve">
-    <value>A call has been placed to {0}. Check your phone for a flash (missed) call and enter the last {1} digits of the call number</value>
+    <value>You will receive a short call at {0}. Enter the last digits of the calling number below</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_SMS_MESSAGE" xml:space="preserve">
-    <value>An SMS has been sent to {0}. Check your phone’s SMS for the verification code and enter it below</value>
+    <value>A verification code has been sent to {0}. Enter it below</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_VE_EMAIL_IS_REQUIRED" xml:space="preserve">
     <value>The e-mail field is required.</value>
@@ -448,7 +448,7 @@
     <value>New password</value>
   </data>
   <data name="GIZ_PASSWORD_RECOVERY_PLEASE_ENTER_RECOVERY_CODE" xml:space="preserve">
-    <value>Please enter the code from the text message we sent to {0}</value>
+    <value>Please enter the verification code we sent to {0}</value>
   </data>
   <data name="GIZ_PASSWORD_RECOVERY_REENTER_CONFIRM" xml:space="preserve">
     <value>Re-enter to confirm</value>
