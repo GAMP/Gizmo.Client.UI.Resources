@@ -139,10 +139,10 @@
     <value>E-kiri on saadetud aadressile {0}. Kontrollige oma e-posti ja sisestage allpool olev kinnituskood.</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_FLASH_CALL_MESSAGE" xml:space="preserve">
-    <value>Kõne on tehtud {0}. Kontrollige oma telefoni vilku (vastamata kõne) ja sisestage kõnenumbri viimased {1} numbrit</value>
+    <value>Numbrile {0} tuleb lühike kõne. Sisestage allpool helistanud numbri viimased numbrid</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_SMS_MESSAGE" xml:space="preserve">
-    <value>SMS on saadetud aadressile {0}. Kontrollige oma telefoni SMS-i ja sisestage allpool olev kinnituskood.</value>
+    <value>Kinnituskood on saadetud numbrile {0}. Sisestage see allpool</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_VE_EMAIL_IS_REQUIRED" xml:space="preserve">
     <value>E-posti väli on kohustuslik.</value>
@@ -439,7 +439,7 @@
     <value>Kuidas soovite oma kontot tuvastada?</value>
   </data>
   <data name="GIZ_PASSWORD_RECOVERY_PLEASE_ENTER_RECOVERY_CODE" xml:space="preserve">
-    <value>Palun sisestage SMS-i saadetud kood aadressile {0}</value>
+    <value>Palun sisestage kinnituskood, mille saatsime numbrile {0}</value>
   </data>
   <data name="GIZ_PASSWORD_RECOVERY_RESET_PASSWORD" xml:space="preserve">
     <value>Parooli taastamine</value>
@@ -1970,5 +1970,26 @@
   </data>
   <data name="GIZ_PASSWORD_RECOVERY_WAITING_CONFIRMATION" xml:space="preserve">
     <value>Kinnituse ootel...</value>
+  </data>
+  <data name="GIZ_CONFIRMATION_PUSH_HINT" xml:space="preserve">
+    <value>Numbrile {0} saadeti kinnitustaotlus. Kinnitage see telefonis ja hoidke see ekraan avatuna.</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_TITLE" xml:space="preserve">
+    <value>Kinnitage telefonis</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Parooli taastamise jätkamiseks kinnitage taotlus telefonis.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_CALL_SUBTITLE" xml:space="preserve">
+    <value>Registreerimise jätkamiseks lõpetage kõne.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Registreerimise jätkamiseks kinnitage taotlus telefonis.</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_TELEGRAM_MESSAGE" xml:space="preserve">
+    <value>Kinnituskood saadeti numbri {0} Telegrami kontole. Kontrollige Telegrami ja sisestage kood allpool</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_VOICE_MESSAGE" xml:space="preserve">
+    <value>Numbrile {0} helistatakse. Vastake kõnele, kuulake kinnituskood ja sisestage see allpool</value>
   </data>
 </root>

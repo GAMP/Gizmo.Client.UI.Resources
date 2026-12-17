@@ -139,10 +139,10 @@
     <value>На адрес {0} было отправлено электронное письмо. Проверьте электронную почту и введите код ниже.</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_FLASH_CALL_MESSAGE" xml:space="preserve">
-    <value>На номер {0} поступит звонок. Проверьте телефон  (пропущенного) вызова и введите последние {1} цифры номера вызова</value>
+    <value>На номер {0} поступит короткий звонок. Введите последние цифры номера, с которого позвонили</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_SMS_MESSAGE" xml:space="preserve">
-    <value>На номер {0} отправлено SMS. Введите код из sms ниже.</value>
+    <value>На номер {0} отправлен код подтверждения. Введите его ниже</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_VE_EMAIL_IS_REQUIRED" xml:space="preserve">
     <value>Поле e-mail обязательно для заполнения.</value>
@@ -442,7 +442,7 @@
     <value>Как вы хотите идентифицировать свою учётную запись?</value>
   </data>
   <data name="GIZ_PASSWORD_RECOVERY_PLEASE_ENTER_RECOVERY_CODE" xml:space="preserve">
-    <value>Пожалуйста, введите код из SMS, который отправили на {0}</value>
+    <value>Пожалуйста, введите код подтверждения, отправленный на {0}</value>
   </data>
   <data name="GIZ_PASSWORD_RECOVERY_RESET_PASSWORD" xml:space="preserve">
     <value>Сброс пароля</value>
@@ -1971,5 +1971,26 @@
   </data>
   <data name="GIZ_PASSWORD_RECOVERY_WAITING_CONFIRMATION" xml:space="preserve">
     <value>Ожидание подтверждения...</value>
+  </data>
+  <data name="GIZ_CONFIRMATION_PUSH_HINT" xml:space="preserve">
+    <value>На номер {0} отправлен запрос подтверждения. Подтвердите его на телефоне и не закрывайте эту страницу.</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_TITLE" xml:space="preserve">
+    <value>Подтверждение на телефоне</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Подтвердите запрос на телефоне, чтобы продолжить восстановление пароля.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_CALL_SUBTITLE" xml:space="preserve">
+    <value>Завершите звонок, чтобы продолжить регистрацию.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Подтвердите запрос на телефоне, чтобы продолжить регистрацию.</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_TELEGRAM_MESSAGE" xml:space="preserve">
+    <value>Код подтверждения отправлен в Telegram номера {0}. Проверьте Telegram и введите код ниже</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_VOICE_MESSAGE" xml:space="preserve">
+    <value>На номер {0} поступит звонок. Ответьте, прослушайте код подтверждения и введите его ниже</value>
   </data>
 </root>

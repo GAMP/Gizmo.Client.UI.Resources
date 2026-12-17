@@ -139,10 +139,10 @@
     <value>E-poštno sporočilo je bilo poslano na {0}. Preverite svojo e-pošto za potrditveno kodo in jo vnesite spodaj</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_FLASH_CALL_MESSAGE" xml:space="preserve">
-    <value>Klic je bil opravljen na {0}. V telefonu preverite hitri (zgrešeni) klic in vnesite zadnje {1} številke klicne številke</value>
+    <value>Na {0} boste prejeli kratek klic. Spodaj vnesite zadnje števke klicne številke</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_SMS_MESSAGE" xml:space="preserve">
-    <value>SMS je bil poslan na {0}. Preverite kodo za preverjanje v SMS-u telefona in jo vnesite spodaj</value>
+    <value>Koda za preverjanje je bila poslana na {0}. Vnesite jo spodaj</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_VE_EMAIL_IS_REQUIRED" xml:space="preserve">
     <value>Polje za e-pošto je obvezno.</value>
@@ -439,7 +439,7 @@
     <value>Kako želite identificirati svoj račun?</value>
   </data>
   <data name="GIZ_PASSWORD_RECOVERY_PLEASE_ENTER_RECOVERY_CODE" xml:space="preserve">
-    <value>Vnesite kodo iz besedilnega sporočila, ki smo ga poslali na {0}</value>
+    <value>Vnesite kodo za preverjanje, ki smo jo poslali na {0}</value>
   </data>
   <data name="GIZ_PASSWORD_RECOVERY_RESET_PASSWORD" xml:space="preserve">
     <value>Ponastavitev gesla</value>
@@ -1971,5 +1971,26 @@ Prosimo, napolnite svoj račun zdaj.</value>
   </data>
   <data name="GIZ_PASSWORD_RECOVERY_WAITING_CONFIRMATION" xml:space="preserve">
     <value>Čakanje na potrditev...</value>
+  </data>
+  <data name="GIZ_CONFIRMATION_PUSH_HINT" xml:space="preserve">
+    <value>Na {0} je bila poslana zahteva za potrditev. Sprejmite jo na telefonu in pustite ta zaslon odprt.</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_TITLE" xml:space="preserve">
+    <value>Potrdite na telefonu</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Potrdite zahtevo na telefonu za nadaljevanje obnovitve gesla.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_CALL_SUBTITLE" xml:space="preserve">
+    <value>Dokončajte klic za nadaljevanje registracije.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Potrdite zahtevo na telefonu za nadaljevanje registracije.</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_TELEGRAM_MESSAGE" xml:space="preserve">
+    <value>Koda za preverjanje je bila poslana v račun Telegram številke {0}. Preverite Telegram in spodaj vnesite kodo</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_VOICE_MESSAGE" xml:space="preserve">
+    <value>Na {0} boste prejeli klic. Sprejmite ga, poslušajte kodo za preverjanje in jo vnesite spodaj</value>
   </data>
 </root>

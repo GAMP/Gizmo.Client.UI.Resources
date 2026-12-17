@@ -139,10 +139,10 @@
     <value>Εστάλη email στη διεύθυνση {0}. Ελέγξτε το email σας για τον κωδικό επιβεβαίωση και πληκτρολογήστε τον παρακάτω:</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_FLASH_CALL_MESSAGE" xml:space="preserve">
-    <value>Έγινε κλήση στον αριθμό {0}. Ελέγξτε το τηλέφωνό σας για μια αναπάντητη κλήση και πληκτρολογήστε τα τελευταία {1} ψηφία του αριθμού που σας κάλεσε</value>
+    <value>Θα λάβετε μια σύντομη κλήση στο {0}. Εισαγάγετε παρακάτω τα τελευταία ψηφία του αριθμού που σας κάλεσε</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_SMS_MESSAGE" xml:space="preserve">
-    <value>Εστάλη SMS στον αριθμό {0}. Ελέγξτε το κινητό σας για τον κωδικό επιβεβαίωση και πληκτρολογήστε τον παρακάτω</value>
+    <value>Ένας κωδικός επιβεβαίωσης στάλθηκε στον αριθμό {0}. Πληκτρολογήστε τον παρακάτω</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_VE_EMAIL_IS_REQUIRED" xml:space="preserve">
     <value>Το πεδίο e-mail είναι υποχρεωτικό.</value>
@@ -439,7 +439,7 @@
     <value>Πώς θα θέλατε να ταυτοποιήσετε τον λογαριασμό σας;</value>
   </data>
   <data name="GIZ_PASSWORD_RECOVERY_PLEASE_ENTER_RECOVERY_CODE" xml:space="preserve">
-    <value>Παρακαλώ εισάγετε τον κωδικό του μηνύματος που σας στείλαμε στο {0}</value>
+    <value>Παρακαλώ εισάγετε τον κωδικό επιβεβαίωσης που σας στείλαμε στο {0}</value>
   </data>
   <data name="GIZ_PASSWORD_RECOVERY_RESET_PASSWORD" xml:space="preserve">
     <value>Επαναφορά κωδικού</value>
@@ -1972,5 +1972,26 @@
   </data>
   <data name="GIZ_PASSWORD_RECOVERY_WAITING_CONFIRMATION" xml:space="preserve">
     <value>Αναμονή επιβεβαίωσης...</value>
+  </data>
+  <data name="GIZ_CONFIRMATION_PUSH_HINT" xml:space="preserve">
+    <value>Στάλθηκε αίτημα επιβεβαίωσης στο {0}. Αποδεχτείτε το στο τηλέφωνό σας και κρατήστε αυτή την οθόνη ανοιχτή.</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_TITLE" xml:space="preserve">
+    <value>Επιβεβαίωση στο τηλέφωνο</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Επιβεβαιώστε το αίτημα στο τηλέφωνό σας για να συνεχίσετε την ανάκτηση κωδικού.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_CALL_SUBTITLE" xml:space="preserve">
+    <value>Ολοκληρώστε την κλήση για να συνεχίσετε την εγγραφή.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Επιβεβαιώστε το αίτημα στο τηλέφωνό σας για να συνεχίσετε την εγγραφή.</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_TELEGRAM_MESSAGE" xml:space="preserve">
+    <value>Ένας κωδικός επιβεβαίωσης στάλθηκε στον λογαριασμό Telegram του {0}. Ελέγξτε το Telegram και εισαγάγετε τον κωδικό παρακάτω</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_VOICE_MESSAGE" xml:space="preserve">
+    <value>Θα λάβετε κλήση στο {0}. Απαντήστε, ακούστε τον κωδικό επιβεβαίωσης και εισαγάγετέ τον παρακάτω</value>
   </data>
 </root>

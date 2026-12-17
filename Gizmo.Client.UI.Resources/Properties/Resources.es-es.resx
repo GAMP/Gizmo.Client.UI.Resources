@@ -139,10 +139,10 @@
     <value>Se ha enviado un correo electrónico a {0}. Verifica el correo electrónico para obtener el código de verificación e ingrésalo a continuación</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_FLASH_CALL_MESSAGE" xml:space="preserve">
-    <value>Se ha realizado una llamada al número {0}. Verifica en tu teléfono una llamada perdida e ingresa los últimos {1} dígitos.</value>
+    <value>Recibirás una llamada breve al número {0}. Introduce a continuación los últimos dígitos del número que te llamó</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_SMS_MESSAGE" xml:space="preserve">
-    <value>Se ha enviado un mensaje de texto al número {0}. Verifica el código en el mensaje en tu teléfono e ingrésalo a continuación</value>
+    <value>Se ha enviado un código de verificación al número {0}. Introdúcelo a continuación</value>
   </data>
   <data name="GIZ_USER_CONFIRMATION_VE_EMAIL_IS_REQUIRED" xml:space="preserve">
     <value>El campo de correo electrónico es obligatorio</value>
@@ -439,7 +439,7 @@
     <value>¿Cómo le gustaría identificar su cuenta?</value>
   </data>
   <data name="GIZ_PASSWORD_RECOVERY_PLEASE_ENTER_RECOVERY_CODE" xml:space="preserve">
-    <value>Introduce el código del mensaje de texto que enviamos a {0}</value>
+    <value>Introduce el código de verificación que enviamos a {0}</value>
   </data>
   <data name="GIZ_PASSWORD_RECOVERY_RESET_PASSWORD" xml:space="preserve">
     <value>Restablecer la contraseña</value>
@@ -1971,5 +1971,26 @@ Por favor recargue su cuenta ahora.</value>
   </data>
   <data name="GIZ_PASSWORD_RECOVERY_WAITING_CONFIRMATION" xml:space="preserve">
     <value>Esperando confirmación...</value>
+  </data>
+  <data name="GIZ_CONFIRMATION_PUSH_HINT" xml:space="preserve">
+    <value>Se ha enviado una solicitud de confirmación a {0}. Acéptela en su teléfono y mantenga esta pantalla abierta.</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_TITLE" xml:space="preserve">
+    <value>Confirme en su teléfono</value>
+  </data>
+  <data name="GIZ_PASSWORD_RECOVERY_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Confirme la solicitud en su teléfono para continuar con la recuperación de la contraseña.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_CALL_SUBTITLE" xml:space="preserve">
+    <value>Complete la llamada para continuar con el registro.</value>
+  </data>
+  <data name="GIZ_REGISTRATION_PUSH_SUBTITLE" xml:space="preserve">
+    <value>Confirme la solicitud en su teléfono para continuar con el registro.</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_TELEGRAM_MESSAGE" xml:space="preserve">
+    <value>Se ha enviado un código de verificación a la cuenta de Telegram del número {0}. Revisa Telegram e introduce el código a continuación</value>
+  </data>
+  <data name="GIZ_USER_CONFIRMATION_VOICE_MESSAGE" xml:space="preserve">
+    <value>Recibirás una llamada al número {0}. Contesta, escucha el código de verificación e introdúcelo a continuación</value>
   </data>
 </root>
